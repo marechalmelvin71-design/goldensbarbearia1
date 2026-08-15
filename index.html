@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goldens Barbearia | Experiência Premium</title>
+    
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Arquivo CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animação de Entrada (Splash Screen) -->
+    <div id="intro-screen">
+        <div class="intro-content">
+            <h1 class="intro-title">GOLDENS <span>BARBEARIA</span></h1>
+            <div class="intro-loader"></div>
+        </div>
+    </div>
+
+    <!-- CANVAS DAS PARTÍCULAS / BRILHOS DINÂMICOS DO FUNDO -->
+    <canvas id="bg-particles"></canvas>
+    
+    <!-- Luzes de Glow Suaves no Fundo -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- Header / Nav -->
+    <header id="navbar">
+        <div class="logo">GOLDENS <span>BARBEARIA</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#diferenciais">Diferenciais</a></li>
+                <li><a href="#espaco">Nosso Espaço</a></li>
+                <li><a href="#galeria">Modelos de Corte</a></li>
+                <li><a href="#precos">Preços</a></li>
+                <li><a href="#localizacao">Localização</a></li>
+                <li><a href="#avaliacoes">Avaliações</a></li>
+            </ul>
+        </nav>
+        <a href="https://wa.me/551155395678" target="_blank" class="btn-header">
+            <i class="fa-brands fa-whatsapp"></i> Agendar
+        </a>
+    </header>
+
+    <!-- 1º LUGAR: Hero Section Animada -->
+    <section class="hero">
+        <div class="badge-google">
+            <i class="fa-solid fa-star"></i>
+            <span>5.0 (200+ Avaliações no Google)</span>
+        </div>
+        <h1>Domínio Técnico e<br>Estilo Sem Limites</h1>
+        <p>Do clássico ao corte moderno, alinhamento perfeito e acabamento impecável em um ambiente exclusivo.</p>
+        <a href="https://wa.me/551155395678" target="_blank" class="btn-main">
+            Garantir Meu Horário <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </section>
+
+    <!-- 2º LUGAR: Cards de Diferenciais -->
+    <section class="section-container" id="diferenciais">
+        <div class="section-title animate-on-scroll">
+            <h2>Por Que Escolher a Goldens?</h2>
+            <p>Atenção aos detalhes e padrão de excelência em cada atendimento</p>
+        </div>
+
+        <div class="cards-grid">
+            <div class="card animate-on-scroll">
+                <i class="fa-solid fa-clock card-icon"></i>
+                <h3>Atendimento Pontual</h3>
+                <p>Respeito total ao seu tempo. Horários agendados com precisão e sem filas de espera.</p>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <i class="fa-solid fa-user-check card-icon"></i>
+                <h3>Consultoria de Imagem</h3>
+                <p>Análise de formato do rosto e tipo de fio para indicar o melhor corte para o seu estilo.</p>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <i class="fa-solid fa-pump-soap card-icon"></i>
+                <h3>Produtos de Alta Linha</h3>
+                <p>Utilizamos pomadas, óleos e balms de marcas consagradas para proteger e tratar seu cabelo e barba.</p>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <i class="fa-solid fa-wand-magic-sparkles card-icon"></i>
+                <h3>Acabamento Impecável</h3>
+                <p>Alinhamento preciso na navalha, pezinho limpo e detalhes refinados que fazem a diferença.</p>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <i class="fa-solid fa-shield-cat card-icon"></i>
+                <h3>Higiene e Biossegurança</h3>
+                <p>Lâminas 100% descartáveis e ferramentas devidamente higienizadas e esterilizadas a cada cliente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3º LUGAR: SEÇÃO CONHEÇA NOSSO ESPAÇO -->
+    <section class="section-container" id="espaco">
+        <div class="section-title animate-on-scroll">
+            <h2>Conheça Nosso Espaço</h2>
+            <p>Um ambiente moderno, confortável e preparado para oferecer a melhor experiência</p>
+        </div>
+
+        <div class="space-gallery-grid">
+            <div class="space-item animate-on-scroll">
+                <img src="https://cdn.discordapp.com/attachments/1530280564337147924/1538284865655537774/image.png?ex=6a821eeb&is=6a80cd6b&hm=eb5ac5883b7b8de91e973e41b1e10fcfebcaf2f64e8f94f1c6e74d5ddaf619e8" alt="Espaço Goldens Barbearia 1" onerror="this.src='https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80'">
+                <div class="space-overlay">
+                    <span>Ambiente Exclusivo</span>
+                </div>
+            </div>
+            <div class="space-item animate-on-scroll">
+                <img src="https://cdn.discordapp.com/attachments/1530280564337147924/1538285035788967986/image.png?ex=6a821f14&is=6a80cd94&hm=b0a2a5d467d9cd215afbc754a24186b492fd728aacfba089081b6c419404da63" alt="Espaço Goldens Barbearia 2" onerror="this.src='https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80'">
+                <div class="space-overlay">
+                    <span>Estrutura de Atendimento</span>
+                </div>
+            </div>
+            <div class="space-item animate-on-scroll">
+                <img src="https://cdn.discordapp.com/attachments/1530280564337147924/1538285060627632158/image.png?ex=6a821f1a&is=6a80cd9a&hm=fd5b95c50db8dae1acd2622f6005fc3d54a07b80a1c18d9ddda46322e105873f" alt="Espaço Goldens Barbearia 3" onerror="this.src='https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80'">
+                <div class="space-overlay">
+                    <span>Bancadas Profissionais</span>
+                </div>
+            </div>
+            <div class="space-item animate-on-scroll">
+                <img src="https://cdn.discordapp.com/attachments/1530280564337147924/1538285060627632158/image.png?ex=6a821f1a&is=6a80cd9a&hm=fd5b95c50db8dae1acd2622f6005fc3d54a07b80a1c18d9ddda46322e105873f" alt="Espaço Goldens Barbearia 4" onerror="this.src='https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80'">
+                <div class="space-overlay">
+                    <span>Conforto & Sofisticação</span>
+                </div>
+            </div>
+            <div class="space-item animate-on-scroll">
+                <img src="https://cdn.discordapp.com/attachments/1530280564337147924/1538285249669107763/image.png?ex=6a821f47&is=6a80cdc7&hm=b1bec60d3b1a72b8c79b0f769230daa31af1b7f5a1c11c3ffeaee050ddf3265f" alt="Espaço Goldens Barbearia 5" onerror="this.src='https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=800&q=80'">
+                <div class="space-overlay">
+                    <span>Detalhes de Padrão Premium</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modelos e Estilos de Corte -->
+    <section class="section-container" id="galeria">
+        <div class="section-title animate-on-scroll">
+            <h2>Modelos & Estilos de Corte</h2>
+            <p>Confira alguns dos nossos trabalhos e inspire-se para o seu próximo visual</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item animate-on-scroll">
+                <img src="https://media.discordapp.net/attachments/1530280564337147924/1538276063065415861/IMG_6572.png?ex=6a8216b9&is=6a80c539&hm=0443989ddd4ae6911304edfba167570b1f3fafd93c1edc694ce0693ec9cda9b4" alt="Modelo de corte 1" onerror="this.src='https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80'">
+                <div class="gallery-overlay">
+                    <span>Fade Moderno</span>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <img src="https://media.discordapp.net/attachments/1530280564337147924/1538276063371726908/IMG_6573.png?ex=6a8216b9&is=6a80c539&hm=a9b57ee79cd3e2afb0709a250b62bab872beea710e7d3b5a72684ea8c9888f52" alt="Modelo de corte 2" onerror="this.src='https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80'">
+                <div class="gallery-overlay">
+                    <span>Corte Texturizado</span>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <img src="https://media.discordapp.net/attachments/1530280564337147924/1538276063711461536/IMG_6574.png?ex=6a8216b9&is=6a80c539&hm=06e40b186e183c2565f3478418be7ace675b3f480faeb924f91cf8b7dc12e65b" alt="Modelo de corte 3" onerror="this.src='https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80'">
+                <div class="gallery-overlay">
+                    <span>Degradê Alinhado</span>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <img src="https://media.discordapp.net/attachments/1530280564337147924/1538276063992488027/IMG_6575.png?ex=6a8216b9&is=6a80c539&hm=650e76345db62aed99c18b8a21d531de634442b9e998503af1a63ed88a28ace2" alt="Modelo de corte 4" onerror="this.src='https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80'">
+                <div class="gallery-overlay">
+                    <span>Estilo Freestyle</span>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <img src="https://media.discordapp.net/attachments/1530280564337147924/1538276642315833385/IMG_6577.png?ex=6a821743&is=6a80c5c3&hm=9c9e3761904155a458ada95d12ef06848a92590b47e3515ef2e070783b231ff1" alt="Modelo de corte 5" onerror="this.src='https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80'">
+                <div class="gallery-overlay">
+                    <span>Corte Americano</span>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <img src="https://media.discordapp.net/attachments/1530280564337147924/1538276642596593827/IMG_6578.png?ex=6a821743&is=6a80c5c3&hm=7624fcaf1e0f75276c8bb7e71d29b27acb4c42f05170573fc610bacbfc5e6119" alt="Modelo de corte 6" onerror="this.src='https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=800&q=80'">
+                <div class="gallery-overlay">
+                    <span>Barba & Cabelo Goldens</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tabela de Preços -->
+    <section class="section-container" id="precos">
+        <div class="section-title animate-on-scroll">
+            <h2>Tabela de Serviços</h2>
+            <p>Selecione os serviços desejados para calcular o valor do seu atendimento</p>
+        </div>
+
+        <div class="pricing-list animate-on-scroll">
+            <label class="price-item">
+                <div class="price-info">
+                    <input type="checkbox" class="service-checkbox" data-price="80" data-name="Corte Cabelo">
+                    <h4>Corte Cabelo</h4>
+                </div>
+                <div class="price-tag">R$ 80</div>
+            </label>
+
+            <label class="price-item">
+                <div class="price-info">
+                    <input type="checkbox" class="service-checkbox" data-price="65" data-name="Barba">
+                    <h4>Barba</h4>
+                </div>
+                <div class="price-tag">R$ 65</div>
+            </label>
+
+            <label class="price-item">
+                <div class="price-info">
+                    <input type="checkbox" class="service-checkbox" data-price="130" data-name="Cabelo e Barba">
+                    <h4>Cabelo e Barba</h4>
+                </div>
+                <div class="price-tag">R$ 130</div>
+            </label>
+        </div>
+
+        <!-- Calculadora de Total -->
+        <div class="total-box animate-on-scroll">
+            <div class="total-text">
+                <span>Total Estimado:</span>
+                <h3 id="total-price">R$ 0,00</h3>
+            </div>
+            <a href="#" id="btn-agendar-calculated" class="btn-main disabled">
+                Agendar Selecionados <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Localização e Contato -->
+    <section class="section-container" id="localizacao">
+        <div class="section-title animate-on-scroll">
+            <h2>Onde Estamos</h2>
+            <p>Venha nos visitar ou tire suas dúvidas diretamente pelo WhatsApp</p>
+        </div>
+
+        <div class="contact-card animate-on-scroll">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Endereço</h4>
+                        <p>Acesse pelo Google Maps para traçar sua rota</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Telefone / WhatsApp</h4>
+                        <p>+55 (11) 5539-5678</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-buttons">
+                <a href="https://maps.app.goo.gl/s64Nx2MP6TrX9HySA" target="_blank" class="btn-location">
+                    <i class="fa-solid fa-map-location-dot"></i> Abrir no Google Maps
+                </a>
+                <a href="https://wa.me/551155395678" target="_blank" class="btn-main">
+                    <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avaliações -->
+    <section class="section-container" id="avaliacoes">
+        <div class="section-title animate-on-scroll">
+            <h2>O Que Dizem Nossos Clientes</h2>
+            <p>Avaliações reais de quem viveu a experiência Goldens</p>
+        </div>
+
+        <div class="reviews-grid">
+            <div class="review-card animate-on-scroll">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Atendimento sensacional! A consultoria fez toda diferença, o barbeiro entendeu exatamente o estilo de corte que combinava com meu rosto. Saio sempre satisfeito."</p>
+                <div class="reviewer-info">
+                    <strong>Lucas Andrade</strong>
+                    <span>Cliente há 2 anos</span>
+                </div>
+            </div>
+
+            <div class="review-card animate-on-scroll">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Melhor barbearia da cidade sem dúvidas! O degradê e a barboterapia com toalha quente são impecáveis. Saio de lá renovado toda semana."</p>
+                <div class="reviewer-info">
+                    <strong>Matheus Oliveira</strong>
+                    <span>Cliente Frequente</span>
+                </div>
+            </div>
+
+            <div class="review-card animate-on-scroll">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Pontualidade nota 10, higienização impecável e um acabamento na navalha perfeito. A atenção aos detalhes do barbeiro é diferencial!"</p>
+                <div class="reviewer-info">
+                    <strong>Gabriel Souza</strong>
+                    <span>Cliente Novo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
